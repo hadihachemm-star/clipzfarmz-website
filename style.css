@@ -1,0 +1,23 @@
+:root { --bg: #0e0f13; --karte: #171922; --text: #e9eaf0; --leise: #9aa0b4; --akzent: #ffd23c; --rand: #262938; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+header { border-bottom: 1px solid var(--rand); }
+.wrap { max-width: 760px; margin: 0 auto; padding: 0 20px; }
+nav { display: flex; align-items: center; justify-content: space-between; padding: 18px 0; gap: 16px; flex-wrap: wrap; }
+.logo { font-weight: 800; font-size: 20px; letter-spacing: .3px; color: var(--text); text-decoration: none; }
+.logo span { color: var(--akzent); }
+nav ul { list-style: none; display: flex; gap: 18px; margin: 0; padding: 0; flex-wrap: wrap; }
+nav a { color: var(--leise); text-decoration: none; font-size: 14px; }
+nav a:hover, nav a[aria-current] { color: var(--akzent); }
+main { padding: 40px 0 64px; }
+h1 { font-size: clamp(28px, 6vw, 40px); line-height: 1.15; margin: 0 0 12px; }
+h2 { font-size: 20px; margin: 36px 0 8px; }
+p, li { color: #d3d5df; }
+.lead { font-size: 18px; color: var(--leise); }
+.karten { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; margin: 28px 0; }
+.karte { background: var(--karte); border: 1px solid var(--rand); border-radius: 12px; padding: 18px; }
+.karte b { display: block; margin-bottom: 4px; color: var(--text); }
+.platzhalter { background: #3a2f00; color: var(--akzent); padding: 0 4px; border-radius: 4px; }
+a { color: var(--akzent); }
+footer { border-top: 1px solid var(--rand); color: var(--leise); font-size: 14px; padding: 22px 0; }
+footer a { color: var(--leise); margin-right: 16px; }
